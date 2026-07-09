@@ -17,6 +17,12 @@ package lab;
 public class Specs {
 
     // TODO ข้อ 4: เขียน JavaDoc ให้เมธอดนี้
+    /**
+     * ค้นหาต่ำเเหน่งดัชนี(index)เเรกทีีพบค่ากุญเเเจที่กำหนดมนอาเรยืจำนวนเต็ม
+     * @param arr อาร์หาข้อมูลจำนวนเต็มตเองไม่เป็นnull
+     * @param key ค่ากุญเเจจำนวนเต็มค้าหาตำเเหน่งอาเรย์
+     * @return ตำเเหน่งเเรกที่พยค่ากุญเเจนั้น
+     */
     public static int firstIndexOf(int[] arr, int key) {
         if (arr == null) throw new IllegalArgumentException("arr must not be null");
         for (int i = 0; i < arr.length; i++)
@@ -25,10 +31,10 @@ public class Specs {
     }
 
     // TODO ข้อ 5: เขียน JavaDoc ให้เมธอดนี้
-    /**
+    /**คำนวนหารัสมีพื้นที่ตามที่กำหนดไว้
      * 
-     * @param radius
-     * @return
+     * @param radius รัสมีวงกลมที่คำนวน
+     * @return  พื้นที่คำนวนมนรูปเเบบทศนิยม
      */
     public static double circleArea(double radius) {
         if (radius < 0) throw new IllegalArgumentException("radius must be >= 0");
@@ -38,6 +44,13 @@ public class Specs {
     // TODO ข้อ 6: เขียน JavaDoc ให้เมธอดนี้
     //   (เมธอดนี้ตัดช่องว่างหน้า-หลัง แล้วแปลงเป็นตัวพิมพ์เล็ก;
     //    input null ให้คืน string ว่าง)
+
+    /**
+     * ค้นหาต่ำเเหน่งดัชนี(index)เเรกทีีพบค่ากุญเเเจที่กำหนดมนอาเรยืจำนวนเต็ม
+     * @param s ข้อความรูปเเบบจัดข้อมูล
+     * @return ข้อความช่องว่างเป็นพิมเล็ก หรือส่งกลับไปอักระว่างเปล่า
+     */
+    
     public static String normalize(String s) {
         if (s == null) return "";
         return s.trim().toLowerCase();
